@@ -59,33 +59,6 @@ python scripts/preprocess.py ... --mask-mode fill --template-mask MNI152_T1_1mm_
 python scripts/make_subjects_csv.py --dwi-dir DWI --adc-dir ADC --out subjects.csv   # --lesion-dir, --mask-dir 선택
 ```
 
-피험자 ID는 파일명(하위 폴더면 폴더명)을 `_`로 나눈 `[0]` (예: `P001_DWI_b1000.nii.gz` → `P001`). 다르면 `--sep`, `--index`로 변경.
-
-`ADC/`, `DWI/`, `subjects.csv`, NIfTI 파일은 `.gitignore`에 들어 있어 환자 데이터가 push되지 않음.
-
-출력(`out/sub`): `dwi_mni, adc_mni, b0_mni, w_mni, lesion_mni, brainmask_mni, disp(X,Y,Z,3 voxel), jacobian`,
-affine 변환 파일, `stats.json`(folding 비율, Jacobian min/max, ADC 스케일과 적용 후 뇌 중앙값, `adc_scale_method`: `unit` 표준 단위 / `fitted` 비표준 배율을 DWI로 찾은 조직·뇌척수액에서 추정 / `ambiguous` ADC 지도가 아닐 수 있음).
-
-
-
-## ANTs와 비교·정량 평가 (정답 없이)
-```bash
-# 피험자마다: affine만 / lireg 모델(여러 개 가능) / ANTs SyN / ANTs SyN + 병변 제외를 같은 affine에서 실행
-python scripts/compare_methods.py --dwi DWI/P001.nii.gz --adc ADC/P001.nii.gz \
-    --template MNI152_T1_1mm_brain.nii.gz --template-mask MNI152_T1_1mm_brain_mask.nii.gz \
-    --model s1=runs/s1/stage1_last.pt --model s2=runs/s2/stage2_last.pt --out out/cmp/P001
-# 전체 요약: 중앙값[IQR], 기준 방법과의 Wilcoxon 부호순위 검정, 이긴 피험자 수(wins)
-python scripts/summarize_eval.py --runs "out/cmp/*" --out out/eval_summary --reference s1
-
-# 폴더 전체를 한 번에 (피험자별 실행 + 요약, 끝난 피험자는 건너뜀; 병변 마스크 폴더는 --lesion-dir)
-python scripts/compare_all.py --dwi-dir DWI --adc-dir ADC --out out/eval --template MNI152_T1_1mm_brain.nii.gz \
-    --template-mask MNI152_T1_1mm_brain_mask.nii.gz --model s1=runs/s1/stage1_last.pt --model s2=runs/s2/stage2_last.pt
-```
-- 지표: 뇌실 Dice·표면거리(피험자 ADC > 1.9e-3 vs 템플릿 T1 어두운 부분, 같은 영역·같은 부피), 뇌 경계 Dice·HD95,
-  병변 부피 비율(비선형 정합 후/전)·병변 |log J| 지수(병변 / 뇌 전체), 접힘 %, Jacobian 분포, 피험자 간 b0 NCC(`cohort_ncc`), 시간.
-- 병변 마스크는 DWI 고신호로 자동 생성(`masks/lesion_affine.nii.gz` 확인). 수동 마스크가 있으면 `--lesion`.
-- 출력: `metrics.json`, `qc.png`(방법별 b0와 템플릿 뇌·뇌실·병변 윤곽), `<방법>/b0_mni, lesion_mni, jacobian`(`--save-disp`: 변위장).
-- ANTs 설정: `--syn-iters 70,50,20`(기본), `--syn-metric mattes|CC`.
 
 ## 테스트
 ```bash

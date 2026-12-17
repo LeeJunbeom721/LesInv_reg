@@ -1,0 +1,121 @@
+[gen_all s0] 250/2000 dice 0.3357 delta 0.0321 cf 0.0000 (0.84s/it)
+[phys_all s0] 250/2000 dice 0.3357 delta 0.1273 cf 0.0000 (0.84s/it)
+[phys_all s0] 500/2000 dice 0.3470 delta 0.1280 cf 0.0000 (0.84s/it)
+[gen_all s0] 500/2000 dice 0.3470 delta 0.0290 cf 0.0000 (0.84s/it)
+[gen_all s0] 750/2000 dice 0.3395 delta 0.0263 cf 0.0000 (0.83s/it)
+[phys_all s0] 750/2000 dice 0.3367 delta 0.1108 cf 0.0000 (0.83s/it)
+[gen_all s0] 1000/2000 dice 0.3301 delta 0.0291 cf 0.0000 (0.82s/it)
+[phys_all s0] 1000/2000 dice 0.3228 delta 0.1297 cf 0.0000 (0.82s/it)
+[gen_all s0] 1250/2000 dice 0.3215 delta 0.0279 cf 0.0000 (0.83s/it)
+[phys_all s0] 1250/2000 dice 0.3181 delta 0.1208 cf 0.0000 (0.83s/it)
+[gen_all s0] 1500/2000 dice 0.3251 delta 0.0340 cf 0.0000 (0.83s/it)
+[phys_all s0] 1500/2000 dice 0.3226 delta 0.1236 cf 0.0000 (0.83s/it)
+[gen_all s0] 1750/2000 dice 0.3131 delta 0.0295 cf 0.0000 (0.83s/it)
+[phys_all s0] 1750/2000 dice 0.3102 delta 0.1184 cf 0.0000 (0.83s/it)
+[gen_all s0] 2000/2000 dice 0.2959 delta 0.0257 cf 0.0000 (0.83s/it)
+saved /home/user/lireg/experiments/results/decomp/gen_all_s0.pt
+[phys_all s0] 2000/2000 dice 0.2939 delta 0.1007 cf 0.0000 (0.83s/it)
+saved /home/user/lireg/experiments/results/decomp/phys_all_s0.pt
+[base_all s0] 250/2000 dice 0.3357 delta 0.0000 cf 0.0000 (0.60s/it)
+[cf_all s0] 250/2000 dice 0.3357 delta 0.0000 cf 0.0000 (0.69s/it)
+[base_all s0] 500/2000 dice 0.3470 delta 0.0000 cf 0.0000 (0.60s/it)
+[cf_all s0] 500/2000 dice 0.3470 delta 0.0000 cf 0.0000 (0.69s/it)
+[base_all s0] 750/2000 dice 0.3389 delta 0.0000 cf 0.0000 (0.59s/it)
+[cf_all s0] 750/2000 dice 0.3393 delta 0.0000 cf 0.0000 (0.68s/it)
+[base_all s0] 1000/2000 dice 0.3259 delta 0.0000 cf 0.0000 (0.59s/it)
+[cf_all s0] 1000/2000 dice 0.3314 delta 0.0000 cf 0.0001 (0.69s/it)
+[base_all s0] 1250/2000 dice 0.3197 delta 0.0000 cf 0.0000 (0.59s/it)
+[cf_all s0] 1250/2000 dice 0.3279 delta 0.0000 cf 0.0001 (0.69s/it)
+[base_all s0] 1500/2000 dice 0.3242 delta 0.0000 cf 0.0000 (0.60s/it)
+[cf_all s0] 1500/2000 dice 0.3339 delta 0.0000 cf 0.0001 (0.69s/it)
+[base_all s0] 1750/2000 dice 0.3118 delta 0.0000 cf 0.0000 (0.60s/it)
+[base_all s0] 2000/2000 dice 0.2954 delta 0.0000 cf 0.0000 (0.60s/it)
+saved /home/user/lireg/experiments/results/decomp/base_all_s0.pt
+[cf_all s0] 1750/2000 dice 0.3235 delta 0.0000 cf 0.0001 (0.69s/it)
+[cf_all s0] 2000/2000 dice 0.3046 delta 0.0000 cf 0.0001 (0.69s/it)
+saved /home/user/lireg/experiments/results/decomp/cf_all_s0.pt
+[phys_ac s0] 250/2000 dice 0.3350 delta 0.1695 cf 0.0000 (0.83s/it)
+[gen_ac s0] 250/2000 dice 0.3350 delta 0.0378 cf 0.0000 (0.85s/it)
+[phys_ac s0] 500/2000 dice 0.3455 delta 0.1618 cf 0.0000 (0.84s/it)
+[gen_ac s0] 500/2000 dice 0.3456 delta 0.0374 cf 0.0000 (0.82s/it)
+[phys_ac s0] 750/2000 dice 0.3328 delta 0.1401 cf 0.0000 (0.82s/it)
+[gen_ac s0] 750/2000 dice 0.3327 delta 0.0325 cf 0.0000 (0.81s/it)
+[phys_ac s0] 1000/2000 dice 0.3199 delta 0.1543 cf 0.0000 (0.82s/it)
+[gen_ac s0] 1000/2000 dice 0.3193 delta 0.0349 cf 0.0000 (0.81s/it)
+[phys_ac s0] 1250/2000 dice 0.3169 delta 0.1383 cf 0.0000 (0.82s/it)
+[gen_ac s0] 1250/2000 dice 0.3165 delta 0.0302 cf 0.0000 (0.81s/it)
+[phys_ac s0] 1500/2000 dice 0.3215 delta 0.1543 cf 0.0000 (0.81s/it)
+[gen_ac s0] 1500/2000 dice 0.3215 delta 0.0367 cf 0.0000 (0.80s/it)
+[phys_ac s0] 1750/2000 dice 0.3124 delta 0.1287 cf 0.0000 (0.81s/it)
+[gen_ac s0] 1750/2000 dice 0.3122 delta 0.0340 cf 0.0000 (0.80s/it)
+[phys_ac s0] 2000/2000 dice 0.2938 delta 0.1320 cf 0.0000 (0.81s/it)
+saved /home/user/lireg/experiments/results/decomp/phys_ac_s0.pt
+[base_ac s0] 250/2000 dice 0.3350 delta 0.0000 cf 0.0000 (0.61s/it)
+[gen_ac s0] 2000/2000 dice 0.2937 delta 0.0343 cf 0.0000 (0.81s/it)
+saved /home/user/lireg/experiments/results/decomp/gen_ac_s0.pt
+[base_ac s0] 500/2000 dice 0.3456 delta 0.0000 cf 0.0000 (0.61s/it)
+[cf_ac s0] 250/2000 dice 0.3350 delta 0.0000 cf 0.0000 (0.71s/it)
+[base_ac s0] 750/2000 dice 0.3330 delta 0.0000 cf 0.0000 (0.62s/it)
+[cf_ac s0] 500/2000 dice 0.3456 delta 0.0000 cf 0.0000 (0.72s/it)
+[base_ac s0] 1000/2000 dice 0.3192 delta 0.0000 cf 0.0000 (0.62s/it)
+[cf_ac s0] 750/2000 dice 0.3533 delta 0.0000 cf 0.0020 (0.72s/it)
+[base_ac s0] 1250/2000 dice 0.3165 delta 0.0000 cf 0.0000 (0.61s/it)
+[cf_ac s0] 1000/2000 dice 0.3306 delta 0.0000 cf 0.0001 (0.71s/it)
+[base_ac s0] 1500/2000 dice 0.3220 delta 0.0000 cf 0.0000 (0.61s/it)
+[base_ac s0] 1750/2000 dice 0.3125 delta 0.0000 cf 0.0000 (0.61s/it)
+[cf_ac s0] 1250/2000 dice 0.3307 delta 0.0000 cf 0.0000 (0.70s/it)
+[base_ac s0] 2000/2000 dice 0.2943 delta 0.0000 cf 0.0000 (0.60s/it)
+saved /home/user/lireg/experiments/results/decomp/base_ac_s0.pt
+[cf_ac s0] 1500/2000 dice 0.3369 delta 0.0000 cf 0.0001 (0.70s/it)
+[cf_ac s0] 1750/2000 dice 0.3327 delta 0.0000 cf 0.0002 (0.69s/it)
+[cf_ac s0] 2000/2000 dice 0.3107 delta 0.0000 cf 0.0001 (0.69s/it)
+saved /home/user/lireg/experiments/results/decomp/cf_ac_s0.pt
+base_ac_s0 {"acute": {"label_dice": 0.7135, "clean_dice": 0.7155, "lesion_dice": 0.7139, "lesion_vol": 1.0079, "inv_lesion": 0.024, "inv_peri": 0.0074, "fold_pct": 0.0, "heal_err": 0.1551, "over_heal": 0.0, "det_dice": 0.0, "stage_acc": 0.0}, "subacute": {"label_dice": 0.6569, "clean_dice": 0.6607, "lesion_dice": 0.7244, "lesion_vol": 1.058, "inv_lesion": 0.0381, "inv_peri": 0.0136, "fold_pct": 0.0, "heal_err": 0.1044, "over_heal": 0.0, "det_dice": 0.0, "stage_acc": 1.0}, "chronic": {"label_dice": 0.6861, "clean_dice": 0.6928, "lesion_dice": 0.7789, "lesion_vol": 0.986, "inv_lesion": 0.0186, "inv_peri": 0.0068, "fold_pct": 0.0, "heal_err": 0.1539, "over_heal": 0.0, "det_dice": 0.0, "stage_acc": 0.0}}
+base_all_s0 {"acute": {"label_dice": 0.7112, "clean_dice": 0.7132, "lesion_dice": 0.7113, "lesion_vol": 1.0115, "inv_lesion": 0.0163, "inv_peri": 0.0054, "fold_pct": 0.0, "heal_err": 0.1551, "over_heal": 0.0, "det_dice": 0.0, "stage_acc": 0.0}, "subacute": {"label_dice": 0.6515, "clean_dice": 0.6553, "lesion_dice": 0.7248, "lesion_vol": 1.061, "inv_lesion": 0.0323, "inv_peri": 0.0125, "fold_pct": 0.0, "heal_err": 0.1044, "over_heal": 0.0, "det_dice": 0.0, "stage_acc": 1.0}, "chronic": {"label_dice": 0.6817, "clean_dice": 0.6881, "lesion_dice": 0.7763, "lesion_vol": 1.0079, "inv_lesion": 0.014, "inv_peri": 0.0055, "fold_pct": 0.0, "heal_err": 0.1539, "over_heal": 0.0, "det_dice": 0.0, "stage_acc": 0.0}}
+cf_ac_s0 {"acute": {"label_dice": 0.6911, "clean_dice": 0.6928, "lesion_dice": 0.7035, "lesion_vol": 0.9933, "inv_lesion": 0.0054, "inv_peri": 0.0014, "fold_pct": 0.0, "heal_err": 0.1551, "over_heal": 0.0, "det_dice": 0.0, "stage_acc": 0.0}, "subacute": {"label_dice": 0.6254, "clean_dice": 0.6285, "lesion_dice": 0.6897, "lesion_vol": 0.9778, "inv_lesion": 0.024, "inv_peri": 0.0067, "fold_pct": 0.0, "heal_err": 0.1044, "over_heal": 0.0, "det_dice": 0.0, "stage_acc": 1.0}, "chronic": {"label_dice": 0.6673, "clean_dice": 0.6725, "lesion_dice": 0.7669, "lesion_vol": 0.9869, "inv_lesion": 0.0088, "inv_peri": 0.0021, "fold_pct": 0.0, "heal_err": 0.1539, "over_heal": 0.0, "det_dice": 0.0, "stage_acc": 0.0}}
+cf_all_s0 {"acute": {"label_dice": 0.7001, "clean_dice": 0.7018, "lesion_dice": 0.7075, "lesion_vol": 1.0023, "inv_lesion": 0.009, "inv_peri": 0.003, "fold_pct": 0.0, "heal_err": 0.1551, "over_heal": 0.0, "det_dice": 0.0, "stage_acc": 0.0}, "subacute": {"label_dice": 0.6429, "clean_dice": 0.6462, "lesion_dice": 0.7099, "lesion_vol": 1.0352, "inv_lesion": 0.0293, "inv_peri": 0.0096, "fold_pct": 0.0, "heal_err": 0.1044, "over_heal": 0.0, "det_dice": 0.0, "stage_acc": 1.0}, "chronic": {"label_dice": 0.6754, "clean_dice": 0.6806, "lesion_dice": 0.7725, "lesion_vol": 1.0004, "inv_lesion": 0.0121, "inv_peri": 0.0037, "fold_pct": 0.0, "heal_err": 0.1539, "over_heal": 0.0, "det_dice": 0.0, "stage_acc": 0.0}}
+gen_ac_s0 {"acute": {"label_dice": 0.7141, "clean_dice": 0.7161, "lesion_dice": 0.7127, "lesion_vol": 1.0131, "inv_lesion": 0.0237, "inv_peri": 0.0077, "fold_pct": 0.0, "heal_err": 0.1468, "over_heal": 0.0125, "det_dice": 0.0461, "stage_acc": 0.0}, "subacute": {"label_dice": 0.6578, "clean_dice": 0.6616, "lesion_dice": 0.7225, "lesion_vol": 1.0541, "inv_lesion": 0.034, "inv_peri": 0.0113, "fold_pct": 0.0, "heal_err": 0.1017, "over_heal": 0.0128, "det_dice": 0.1302, "stage_acc": 1.0}, "chronic": {"label_dice": 0.6865, "clean_dice": 0.6931, "lesion_dice": 0.7784, "lesion_vol": 0.9927, "inv_lesion": 0.0162, "inv_peri": 0.0062, "fold_pct": 0.0, "heal_err": 0.1225, "over_heal": 0.0134, "det_dice": 0.4305, "stage_acc": 0.0833}}
+gen_all_s0 {"acute": {"label_dice": 0.7127, "clean_dice": 0.7144, "lesion_dice": 0.7133, "lesion_vol": 1.0169, "inv_lesion": 0.0135, "inv_peri": 0.0051, "fold_pct": 0.0, "heal_err": 0.1519, "over_heal": 0.0079, "det_dice": 0.0408, "stage_acc": 0.0}, "subacute": {"label_dice": 0.6522, "clean_dice": 0.6559, "lesion_dice": 0.73, "lesion_vol": 1.0651, "inv_lesion": 0.029, "inv_peri": 0.0132, "fold_pct": 0.0, "heal_err": 0.102, "over_heal": 0.0084, "det_dice": 0.0324, "stage_acc": 1.0}, "chronic": {"label_dice": 0.6854, "clean_dice": 0.6912, "lesion_dice": 0.7762, "lesion_vol": 1.0186, "inv_lesion": 0.0128, "inv_peri": 0.0055, "fold_pct": 0.0, "heal_err": 0.1318, "over_heal": 0.0087, "det_dice": 0.3009, "stage_acc": 0.0}}
+phys_ac_s0 {"acute": {"label_dice": 0.7138, "clean_dice": 0.7158, "lesion_dice": 0.7121, "lesion_vol": 1.0061, "inv_lesion": 0.0231, "inv_peri": 0.0073, "fold_pct": 0.0, "heal_err": 0.1338, "over_heal": 0.0288, "det_dice": 0.1158, "stage_acc": 0.0}, "subacute": {"label_dice": 0.6582, "clean_dice": 0.6619, "lesion_dice": 0.7236, "lesion_vol": 1.0552, "inv_lesion": 0.0331, "inv_peri": 0.0117, "fold_pct": 0.0, "heal_err": 0.0974, "over_heal": 0.0285, "det_dice": 0.1655, "stage_acc": 0.8333}, "chronic": {"label_dice": 0.686, "clean_dice": 0.6927, "lesion_dice": 0.7781, "lesion_vol": 0.9838, "inv_lesion": 0.0148, "inv_peri": 0.0057, "fold_pct": 0.0, "heal_err": 0.104, "over_heal": 0.0333, "det_dice": 0.3001, "stage_acc": 0.75}}
+phys_all_s0 {"acute": {"label_dice": 0.7129, "clean_dice": 0.7151, "lesion_dice": 0.7142, "lesion_vol": 0.9982, "inv_lesion": 0.0199, "inv_peri": 0.0066, "fold_pct": 0.0, "heal_err": 0.1406, "over_heal": 0.0173, "det_dice": 0.0939, "stage_acc": 0.0}, "subacute": {"label_dice": 0.6527, "clean_dice": 0.6567, "lesion_dice": 0.7273, "lesion_vol": 1.0481, "inv_lesion": 0.0362, "inv_peri": 0.014, "fold_pct": 0.0, "heal_err": 0.0886, "over_heal": 0.0184, "det_dice": 0.2257, "stage_acc": 0.8333}, "chronic": {"label_dice": 0.6823, "clean_dice": 0.6895, "lesion_dice": 0.7833, "lesion_vol": 0.9929, "inv_lesion": 0.015, "inv_peri": 0.0062, "fold_pct": 0.0, "heal_err": 0.1081, "over_heal": 0.0206, "det_dice": 0.4164, "stage_acc": 0.4167}}
+
+[acute]            label_dice lesion_dice  lesion_vol  inv_lesion    inv_peri    heal_err   over_heal    det_dice   stage_acc
+base_all    (n=1)      0.7112      0.7113      1.0115      0.0163      0.0054      0.1551      0.0000      0.0000      0.0000
+cf_all      (n=1)      0.7001      0.7075      1.0023      0.0090      0.0030      0.1551      0.0000      0.0000      0.0000
+gen_all     (n=1)      0.7127      0.7133      1.0169      0.0135      0.0051      0.1519      0.0079      0.0408      0.0000
+phys_all    (n=1)      0.7129      0.7142      0.9982      0.0199      0.0066      0.1406      0.0173      0.0939      0.0000
+base_ac     (n=1)      0.7135      0.7139      1.0079      0.0240      0.0074      0.1551      0.0000      0.0000      0.0000
+cf_ac       (n=1)      0.6911      0.7035      0.9933      0.0054      0.0014      0.1551      0.0000      0.0000      0.0000
+gen_ac      (n=1)      0.7141      0.7127      1.0131      0.0237      0.0077      0.1468      0.0125      0.0461      0.0000
+phys_ac     (n=1)      0.7138      0.7121      1.0061      0.0231      0.0073      0.1338      0.0288      0.1158      0.0000
+
+[subacute]         label_dice lesion_dice  lesion_vol  inv_lesion    inv_peri    heal_err   over_heal    det_dice   stage_acc
+base_all    (n=1)      0.6515      0.7248      1.0610      0.0323      0.0125      0.1044      0.0000      0.0000      1.0000
+cf_all      (n=1)      0.6429      0.7099      1.0352      0.0293      0.0096      0.1044      0.0000      0.0000      1.0000
+gen_all     (n=1)      0.6522      0.7300      1.0651      0.0290      0.0132      0.1020      0.0084      0.0324      1.0000
+phys_all    (n=1)      0.6527      0.7273      1.0481      0.0362      0.0140      0.0886      0.0184      0.2257      0.8333
+base_ac     (n=1)      0.6569      0.7244      1.0580      0.0381      0.0136      0.1044      0.0000      0.0000      1.0000
+cf_ac       (n=1)      0.6254      0.6897      0.9778      0.0240      0.0067      0.1044      0.0000      0.0000      1.0000
+gen_ac      (n=1)      0.6578      0.7225      1.0541      0.0340      0.0113      0.1017      0.0128      0.1302      1.0000
+phys_ac     (n=1)      0.6582      0.7236      1.0552      0.0331      0.0117      0.0974      0.0285      0.1655      0.8333
+
+[chronic]          label_dice lesion_dice  lesion_vol  inv_lesion    inv_peri    heal_err   over_heal    det_dice   stage_acc
+base_all    (n=1)      0.6817      0.7763      1.0079      0.0140      0.0055      0.1539      0.0000      0.0000      0.0000
+cf_all      (n=1)      0.6754      0.7725      1.0004      0.0121      0.0037      0.1539      0.0000      0.0000      0.0000
+gen_all     (n=1)      0.6854      0.7762      1.0186      0.0128      0.0055      0.1318      0.0087      0.3009      0.0000
+phys_all    (n=1)      0.6823      0.7833      0.9929      0.0150      0.0062      0.1081      0.0206      0.4164      0.4167
+base_ac     (n=1)      0.6861      0.7789      0.9860      0.0186      0.0068      0.1539      0.0000      0.0000      0.0000
+cf_ac       (n=1)      0.6673      0.7669      0.9869      0.0088      0.0021      0.1539      0.0000      0.0000      0.0000
+gen_ac      (n=1)      0.6865      0.7784      0.9927      0.0162      0.0062      0.1225      0.0134      0.4305      0.0833
+phys_ac     (n=1)      0.6860      0.7781      0.9838      0.0148      0.0057      0.1040      0.0333      0.3001      0.7500
+
+[mean]             label_dice lesion_dice  lesion_vol  inv_lesion    inv_peri    heal_err   over_heal    det_dice   stage_acc
+base_all    (n=1)      0.6814      0.7374      1.0268      0.0208      0.0078      0.1378      0.0000      0.0000      0.3333
+cf_all      (n=1)      0.6728      0.7300      1.0126      0.0168      0.0055      0.1378      0.0000      0.0000      0.3333
+gen_all     (n=1)      0.6834      0.7398      1.0335      0.0185      0.0079      0.1285      0.0083      0.1247      0.3333
+phys_all    (n=1)      0.6826      0.7416      1.0131      0.0237      0.0089      0.1124      0.0188      0.2453      0.4167
+base_ac     (n=1)      0.6855      0.7391      1.0173      0.0269      0.0093      0.1378      0.0000      0.0000      0.3333
+cf_ac       (n=1)      0.6613      0.7200      0.9860      0.0127      0.0034      0.1378      0.0000      0.0000      0.3333
+gen_ac      (n=1)      0.6861      0.7379      1.0200      0.0246      0.0084      0.1237      0.0129      0.2023      0.3611
+phys_ac     (n=1)      0.6860      0.7379      1.0150      0.0236      0.0082      0.1117      0.0302      0.1938      0.5278
+ALL_DONE

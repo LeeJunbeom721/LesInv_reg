@@ -1,0 +1,59 @@
+  stage1 100/1500 dice-loss 0.4303
+  stage1 200/1500 dice-loss 0.3976
+  stage1 300/1500 dice-loss 0.3969
+  stage1 400/1500 dice-loss 0.0516
+  stage1 500/1500 dice-loss 0.3232
+  stage1 600/1500 dice-loss 0.3423
+  stage1 700/1500 dice-loss 0.4806
+  stage1 800/1500 dice-loss 0.3143
+  stage1 900/1500 dice-loss 0.3748
+  stage1 1000/1500 dice-loss 0.1523
+  stage1 1100/1500 dice-loss 0.2434
+  stage1 1200/1500 dice-loss 0.5030
+  stage1 1300/1500 dice-loss 0.2829
+  stage1 1400/1500 dice-loss 0.4194
+  stage1 1500/1500 dice-loss 0.4451
+stage 1 done in 660s
+stage1 only: {"cohort": {"label_dice": 0.6935680756966273, "lesion_dice": 0.7393988942106565, "lesion_vol": 0.9779719088702578, "fold_pct": 0.0}, "heldout": {"label_dice": 0.6565505415201187, "lesion_dice": 0.7337284311652184, "lesion_vol": 1.035326028644196, "fold_pct": 0.0}} (2s)
+  FT 100/300 loss 0.1191
+  FT 200/300 loss 0.1026
+  FT 300/300 loss 0.1034
+FT: {"cohort": {"label_dice": 0.680831159154574, "lesion_dice": 0.7374875918030739, "lesion_vol": 0.9634846750388105, "fold_pct": 0.0}, "heldout": {"label_dice": 0.6406253799796104, "lesion_dice": 0.725146796554327, "lesion_vol": 1.0138303626980745, "fold_pct": 0.0}} (82s)
+  FT+V 100/300 loss 0.1232
+  FT+V 200/300 loss 0.1054
+  FT+V 300/300 loss 0.1091
+FT+V: {"cohort": {"label_dice": 0.6625234633684158, "lesion_dice": 0.7275410319368044, "lesion_vol": 0.9282060251936194, "fold_pct": 0.0}, "heldout": {"label_dice": 0.6222717016935349, "lesion_dice": 0.7334151044487953, "lesion_vol": 1.00360648160283, "fold_pct": 0.0}} (90s)
+  FT+D 100/300 loss 0.1521
+  FT+D 200/300 loss 0.1302
+  FT+D 300/300 loss 0.1396
+FT+D: {"cohort": {"label_dice": 0.6921520779530207, "lesion_dice": 0.7438510184486707, "lesion_vol": 0.9600960873152928, "fold_pct": 0.0}, "heldout": {"label_dice": 0.6551967635750771, "lesion_dice": 0.7378081902861595, "lesion_vol": 1.024807208768868, "fold_pct": 0.0}} (223s)
+  FT+V+D 100/300 loss 0.1551
+  FT+V+D 200/300 loss 0.1345
+  FT+V+D 300/300 loss 0.1494
+FT+V+D: {"cohort": {"label_dice": 0.6728608657916387, "lesion_dice": 0.728079949816068, "lesion_vol": 0.9345440414280627, "fold_pct": 0.0}, "heldout": {"label_dice": 0.6353124603629112, "lesion_dice": 0.7339864522218704, "lesion_vol": 1.0047567891314313, "fold_pct": 0.0}} (217s)
+  FT+V+Wd 100/300 loss 0.1239
+  FT+V+Wd 200/300 loss 0.1023
+  FT+V+Wd 300/300 loss 0.1098
+FT+V+Wd: {"cohort": {"label_dice": 0.6622446825106939, "lesion_dice": 0.7252306267619133, "lesion_vol": 0.929147661939731, "fold_pct": 0.0}, "heldout": {"label_dice": 0.6226335093379021, "lesion_dice": 0.7342143580317497, "lesion_vol": 1.0049788139982165, "fold_pct": 0.0}} (105s)
+  FT+V+D+Wd 100/300 loss 0.1565
+  FT+V+D+Wd 200/300 loss 0.1323
+  FT+V+D+Wd 300/300 loss 0.1509
+FT+V+D+Wd: {"cohort": {"label_dice": 0.6702032834291458, "lesion_dice": 0.7261626198887825, "lesion_vol": 0.9309508754254118, "fold_pct": 0.0}, "heldout": {"label_dice": 0.6292453110218048, "lesion_dice": 0.7339864522218704, "lesion_vol": 1.0047567891314313, "fold_pct": 0.0}} (250s)
+
+[cohort]     label_dice  lesion_dice   lesion_vol     fold_pct
+stage1 only        0.6936       0.7394       0.9780       0.0000
+FT                 0.6808       0.7375       0.9635       0.0000
+FT+V               0.6625       0.7275       0.9282       0.0000
+FT+D               0.6922       0.7439       0.9601       0.0000
+FT+V+D             0.6729       0.7281       0.9345       0.0000
+FT+V+Wd            0.6622       0.7252       0.9291       0.0000
+FT+V+D+Wd          0.6702       0.7262       0.9310       0.0000
+
+[heldout]     label_dice  lesion_dice   lesion_vol     fold_pct
+stage1 only        0.6566       0.7337       1.0353       0.0000
+FT                 0.6406       0.7251       1.0138       0.0000
+FT+V               0.6223       0.7334       1.0036       0.0000
+FT+D               0.6552       0.7378       1.0248       0.0000
+FT+V+D             0.6353       0.7340       1.0048       0.0000
+FT+V+Wd            0.6226       0.7342       1.0050       0.0000
+FT+V+D+Wd          0.6292       0.7340       1.0048       0.0000

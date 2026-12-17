@@ -1,0 +1,196 @@
+[acute s0] 250/2000 dice-loss 0.3354 (0.70s/it)
+[typed+random s0] 250/2000 dice-loss 0.2351 (0.72s/it)
+[acute s0] 500/2000 dice-loss 0.2836 (0.65s/it)
+[typed+random s0] 500/2000 dice-loss 0.2812 (0.66s/it)
+[acute s0] 750/2000 dice-loss 0.3832 (0.59s/it)
+[typed+random s0] 750/2000 dice-loss 0.3104 (0.60s/it)
+[acute s0] 1000/2000 dice-loss 0.3546 (0.56s/it)
+[typed+random s0] 1000/2000 dice-loss 0.3277 (0.56s/it)
+[acute s0] 1250/2000 dice-loss 0.3125 (0.54s/it)
+[typed+random s0] 1250/2000 dice-loss 0.3772 (0.54s/it)
+[acute s0] 1500/2000 dice-loss 0.4224 (0.53s/it)
+[typed+random s0] 1500/2000 dice-loss 0.3482 (0.53s/it)
+[acute s0] 1750/2000 dice-loss 0.1690 (0.52s/it)
+[typed+random s0] 1750/2000 dice-loss 0.2484 (0.53s/it)
+[acute s0] 2000/2000 dice-loss 0.1881 (0.52s/it)
+saved /home/user/lireg/experiments/results/t2_shinethrough/stage1_acute_s0.pt
+[typed+random s0] 2000/2000 dice-loss 0.2404 (0.52s/it)
+saved /home/user/lireg/experiments/results/t2_shinethrough/stage1_typed+random_s0.pt
+[none s0] 250/2000 dice-loss 0.3949 (0.51s/it)
+[typed s0] 250/2000 dice-loss 0.5085 (0.51s/it)
+[none s0] 500/2000 dice-loss 0.1991 (0.51s/it)
+[typed s0] 500/2000 dice-loss 0.4420 (0.52s/it)
+[none s0] 750/2000 dice-loss 0.3998 (0.51s/it)
+[typed s0] 750/2000 dice-loss 0.2296 (0.52s/it)
+[none s0] 1000/2000 dice-loss 0.3420 (0.51s/it)
+[typed s0] 1000/2000 dice-loss 0.3232 (0.51s/it)
+[none s0] 1250/2000 dice-loss 0.2699 (0.51s/it)
+[typed s0] 1250/2000 dice-loss 0.0834 (0.51s/it)
+[none s0] 1500/2000 dice-loss 0.3242 (0.51s/it)
+[typed s0] 1500/2000 dice-loss 0.1923 (0.52s/it)
+[none s0] 1750/2000 dice-loss 0.4682 (0.51s/it)
+[typed s0] 1750/2000 dice-loss 0.2364 (0.52s/it)
+[none s0] 2000/2000 dice-loss 0.0241 (0.51s/it)
+saved /home/user/lireg/experiments/results/t2_shinethrough/stage1_none_s0.pt
+[typed s0] 2000/2000 dice-loss 0.4596 (0.51s/it)
+saved /home/user/lireg/experiments/results/t2_shinethrough/stage1_typed_s0.pt
+[random s0] 250/2000 dice-loss 0.3354 (0.51s/it)
+[typed+random+mednorm s0] 250/2000 dice-loss 0.2351 (0.50s/it)
+[random s0] 500/2000 dice-loss 0.2838 (0.50s/it)
+[typed+random+mednorm s0] 500/2000 dice-loss 0.2806 (0.49s/it)
+[random s0] 750/2000 dice-loss 0.3846 (0.49s/it)
+[typed+random+mednorm s0] 750/2000 dice-loss 0.3132 (0.49s/it)
+[random s0] 1000/2000 dice-loss 0.3590 (0.49s/it)
+[typed+random+mednorm s0] 1000/2000 dice-loss 0.3289 (0.48s/it)
+[random s0] 1250/2000 dice-loss 0.3145 (0.48s/it)
+[typed+random+mednorm s0] 1250/2000 dice-loss 0.3811 (0.48s/it)
+[random s0] 1500/2000 dice-loss 0.4239 (0.48s/it)
+[typed+random+mednorm s0] 1500/2000 dice-loss 0.3559 (0.48s/it)
+[random s0] 1750/2000 dice-loss 0.1728 (0.48s/it)
+[typed+random+mednorm s0] 1750/2000 dice-loss 0.2468 (0.48s/it)
+[random s0] 2000/2000 dice-loss 0.1834 (0.48s/it)
+saved /home/user/lireg/experiments/results/t2_shinethrough/stage1_random_s0.pt
+[typed+random+mednorm s0] 2000/2000 dice-loss 0.2409 (0.47s/it)
+saved /home/user/lireg/experiments/results/t2_shinethrough/stage1_typed+random+mednorm_s0.pt
+[acute+mednorm s0] 250/2000 dice-loss 0.3354 (0.46s/it)
+[typed+random+wch s0] 250/2000 dice-loss 0.3256 (0.47s/it)
+[acute+mednorm s0] 500/2000 dice-loss 0.2835 (0.47s/it)
+[typed+random+wch s0] 500/2000 dice-loss 0.4471 (0.48s/it)
+[acute+mednorm s0] 750/2000 dice-loss 0.3792 (0.49s/it)
+[typed+random+wch s0] 750/2000 dice-loss 0.3447 (0.49s/it)
+[acute+mednorm s0] 1000/2000 dice-loss 0.3494 (0.50s/it)
+[typed+random+wch s0] 1000/2000 dice-loss 0.3639 (0.50s/it)
+[acute+mednorm s0] 1250/2000 dice-loss 0.3096 (0.49s/it)
+[typed+random+wch s0] 1250/2000 dice-loss 0.4315 (0.50s/it)
+[acute+mednorm s0] 1500/2000 dice-loss 0.4171 (0.49s/it)
+[typed+random+wch s0] 1500/2000 dice-loss 0.5079 (0.49s/it)
+[acute+mednorm s0] 1750/2000 dice-loss 0.1597 (0.49s/it)
+[typed+random+wch s0] 1750/2000 dice-loss 0.3260 (0.50s/it)
+[acute+mednorm s0] 2000/2000 dice-loss 0.1790 (0.49s/it)
+saved /home/user/lireg/experiments/results/t2_shinethrough/stage1_acute+mednorm_s0.pt
+[typed+random+wch s0] 2000/2000 dice-loss 0.2888 (0.50s/it)
+saved /home/user/lireg/experiments/results/t2_shinethrough/stage1_typed+random+wch_s0.pt
+[typed+random+mednorm+wch s0] 250/2000 dice-loss 0.3256 (0.51s/it)
+[typed+random+mednorm+wch s0] 500/2000 dice-loss 0.4470 (0.50s/it)
+[typed+random+mednorm+wch s0] 750/2000 dice-loss 0.3446 (0.50s/it)
+[typed+random+mednorm+wch s0] 1000/2000 dice-loss 0.3608 (0.49s/it)
+[typed+random+mednorm+wch s0] 1250/2000 dice-loss 0.4295 (0.49s/it)
+[typed+random+mednorm+wch s0] 1500/2000 dice-loss 0.4947 (0.48s/it)
+[typed+random+mednorm+wch s0] 1750/2000 dice-loss 0.3261 (0.49s/it)
+[typed+random+mednorm+wch s0] 2000/2000 dice-loss 0.2875 (0.49s/it)
+saved /home/user/lireg/experiments/results/t2_shinethrough/stage1_typed+random+mednorm+wch_s0.pt
+acute+mednorm_s0 {"acute": {"label_dice": 0.7162, "clean_dice": 0.7188, "lesion_dice": 0.7183, "lesion_vol": 1.0036, "inv_lesion": 0.0257, "inv_peri": 0.009, "fold_pct": 0.0}, "subacute": {"label_dice": 0.659, "clean_dice": 0.6631, "lesion_dice": 0.7223, "lesion_vol": 1.0361, "inv_lesion": 0.0389, "inv_peri": 0.0169, "fold_pct": 0.0}, "chronic": {"label_dice": 0.6872, "clean_dice": 0.6946, "lesion_dice": 0.7829, "lesion_vol": 0.9857, "inv_lesion": 0.0292, "inv_peri": 0.0115, "fold_pct": 0.0}}
+acute_s0 {"acute": {"label_dice": 0.708, "clean_dice": 0.7102, "lesion_dice": 0.7101, "lesion_vol": 0.9837, "inv_lesion": 0.0221, "inv_peri": 0.02, "fold_pct": 0.0}, "subacute": {"label_dice": 0.6511, "clean_dice": 0.6549, "lesion_dice": 0.7163, "lesion_vol": 1.0151, "inv_lesion": 0.0359, "inv_peri": 0.029, "fold_pct": 0.0}, "chronic": {"label_dice": 0.6798, "clean_dice": 0.6877, "lesion_dice": 0.7782, "lesion_vol": 0.9684, "inv_lesion": 0.0332, "inv_peri": 0.0198, "fold_pct": 0.0}}
+none_s0 {"acute": {"label_dice": 0.7165, "clean_dice": 0.7189, "lesion_dice": 0.7198, "lesion_vol": 1.024, "inv_lesion": 0.0253, "inv_peri": 0.019, "fold_pct": 0.0}, "subacute": {"label_dice": 0.6608, "clean_dice": 0.6631, "lesion_dice": 0.7207, "lesion_vol": 1.0597, "inv_lesion": 0.04, "inv_peri": 0.0276, "fold_pct": 0.0}, "chronic": {"label_dice": 0.6897, "clean_dice": 0.6965, "lesion_dice": 0.7837, "lesion_vol": 1.009, "inv_lesion": 0.0344, "inv_peri": 0.0237, "fold_pct": 0.0}}
+random_s0 {"acute": {"label_dice": 0.7068, "clean_dice": 0.7092, "lesion_dice": 0.7091, "lesion_vol": 0.9766, "inv_lesion": 0.027, "inv_peri": 0.0196, "fold_pct": 0.0}, "subacute": {"label_dice": 0.6517, "clean_dice": 0.6553, "lesion_dice": 0.7156, "lesion_vol": 1.0179, "inv_lesion": 0.0364, "inv_peri": 0.0255, "fold_pct": 0.0}, "chronic": {"label_dice": 0.6802, "clean_dice": 0.6879, "lesion_dice": 0.7736, "lesion_vol": 0.9573, "inv_lesion": 0.0343, "inv_peri": 0.0188, "fold_pct": 0.0}}
+typed+random+mednorm+wch_s0 {"acute": {"label_dice": 0.7108, "clean_dice": 0.7129, "lesion_dice": 0.7142, "lesion_vol": 1.0135, "inv_lesion": 0.0145, "inv_peri": 0.0049, "fold_pct": 0.0}, "subacute": {"label_dice": 0.6535, "clean_dice": 0.6567, "lesion_dice": 0.7177, "lesion_vol": 1.0423, "inv_lesion": 0.0222, "inv_peri": 0.0071, "fold_pct": 0.0}, "chronic": {"label_dice": 0.6863, "clean_dice": 0.6927, "lesion_dice": 0.7784, "lesion_vol": 1.0049, "inv_lesion": 0.0168, "inv_peri": 0.0059, "fold_pct": 0.0}}
+typed+random+mednorm_s0 {"acute": {"label_dice": 0.7153, "clean_dice": 0.717, "lesion_dice": 0.7175, "lesion_vol": 1.0209, "inv_lesion": 0.0166, "inv_peri": 0.0055, "fold_pct": 0.0}, "subacute": {"label_dice": 0.6579, "clean_dice": 0.6613, "lesion_dice": 0.7247, "lesion_vol": 1.0758, "inv_lesion": 0.0322, "inv_peri": 0.012, "fold_pct": 0.0}, "chronic": {"label_dice": 0.6858, "clean_dice": 0.6914, "lesion_dice": 0.7795, "lesion_vol": 1.0236, "inv_lesion": 0.0201, "inv_peri": 0.0067, "fold_pct": 0.0}}
+typed+random+wch_s0 {"acute": {"label_dice": 0.7059, "clean_dice": 0.7082, "lesion_dice": 0.7094, "lesion_vol": 1.0044, "inv_lesion": 0.0161, "inv_peri": 0.0115, "fold_pct": 0.0}, "subacute": {"label_dice": 0.6478, "clean_dice": 0.6515, "lesion_dice": 0.7115, "lesion_vol": 1.0254, "inv_lesion": 0.0312, "inv_peri": 0.0164, "fold_pct": 0.0}, "chronic": {"label_dice": 0.683, "clean_dice": 0.6898, "lesion_dice": 0.7759, "lesion_vol": 0.9963, "inv_lesion": 0.0193, "inv_peri": 0.0102, "fold_pct": 0.0}}
+typed+random_s0 {"acute": {"label_dice": 0.7173, "clean_dice": 0.7196, "lesion_dice": 0.7193, "lesion_vol": 1.0272, "inv_lesion": 0.0272, "inv_peri": 0.0229, "fold_pct": 0.0}, "subacute": {"label_dice": 0.6603, "clean_dice": 0.664, "lesion_dice": 0.7242, "lesion_vol": 1.0525, "inv_lesion": 0.0489, "inv_peri": 0.0322, "fold_pct": 0.0}, "chronic": {"label_dice": 0.6895, "clean_dice": 0.6972, "lesion_dice": 0.7835, "lesion_vol": 1.0196, "inv_lesion": 0.0334, "inv_peri": 0.0251, "fold_pct": 0.0}}
+typed_s0 {"acute": {"label_dice": 0.7104, "clean_dice": 0.7132, "lesion_dice": 0.7139, "lesion_vol": 1.0211, "inv_lesion": 0.0194, "inv_peri": 0.0151, "fold_pct": 0.0}, "subacute": {"label_dice": 0.6571, "clean_dice": 0.6599, "lesion_dice": 0.7253, "lesion_vol": 1.0862, "inv_lesion": 0.0404, "inv_peri": 0.0224, "fold_pct": 0.0}, "chronic": {"label_dice": 0.6854, "clean_dice": 0.6914, "lesion_dice": 0.7794, "lesion_vol": 1.0221, "inv_lesion": 0.0266, "inv_peri": 0.0158, "fold_pct": 0.0}}
+
+[acute]                label_dice   clean_dice  lesion_dice   lesion_vol   inv_lesion     inv_peri
+none               (n=1)       0.7165       0.7189       0.7198       1.0240       0.0253       0.0190
+acute              (n=1)       0.7080       0.7102       0.7101       0.9837       0.0221       0.0200
+typed              (n=1)       0.7104       0.7132       0.7139       1.0211       0.0194       0.0151
+random             (n=1)       0.7068       0.7092       0.7091       0.9766       0.0270       0.0196
+typed+random       (n=1)       0.7173       0.7196       0.7193       1.0272       0.0272       0.0229
+typed+random+wch   (n=1)       0.7059       0.7082       0.7094       1.0044       0.0161       0.0115
+acute+mednorm      (n=1)       0.7162       0.7188       0.7183       1.0036       0.0257       0.0090
+typed+random+mednorm (n=1)       0.7153       0.7170       0.7175       1.0209       0.0166       0.0055
+typed+random+mednorm+wch (n=1)       0.7108       0.7129       0.7142       1.0135       0.0145       0.0049
+
+[subacute]             label_dice   clean_dice  lesion_dice   lesion_vol   inv_lesion     inv_peri
+none               (n=1)       0.6608       0.6631       0.7207       1.0597       0.0400       0.0276
+acute              (n=1)       0.6511       0.6549       0.7163       1.0151       0.0359       0.0290
+typed              (n=1)       0.6571       0.6599       0.7253       1.0862       0.0404       0.0224
+random             (n=1)       0.6517       0.6553       0.7156       1.0179       0.0364       0.0255
+typed+random       (n=1)       0.6603       0.6640       0.7242       1.0525       0.0489       0.0322
+typed+random+wch   (n=1)       0.6478       0.6515       0.7115       1.0254       0.0312       0.0164
+acute+mednorm      (n=1)       0.6590       0.6631       0.7223       1.0361       0.0389       0.0169
+typed+random+mednorm (n=1)       0.6579       0.6613       0.7247       1.0758       0.0322       0.0120
+typed+random+mednorm+wch (n=1)       0.6535       0.6567       0.7177       1.0423       0.0222       0.0071
+
+[chronic]              label_dice   clean_dice  lesion_dice   lesion_vol   inv_lesion     inv_peri
+none               (n=1)       0.6897       0.6965       0.7837       1.0090       0.0344       0.0237
+acute              (n=1)       0.6798       0.6877       0.7782       0.9684       0.0332       0.0198
+typed              (n=1)       0.6854       0.6914       0.7794       1.0221       0.0266       0.0158
+random             (n=1)       0.6802       0.6879       0.7736       0.9573       0.0343       0.0188
+typed+random       (n=1)       0.6895       0.6972       0.7835       1.0196       0.0334       0.0251
+typed+random+wch   (n=1)       0.6830       0.6898       0.7759       0.9963       0.0193       0.0102
+acute+mednorm      (n=1)       0.6872       0.6946       0.7829       0.9857       0.0292       0.0115
+typed+random+mednorm (n=1)       0.6858       0.6914       0.7795       1.0236       0.0201       0.0067
+typed+random+mednorm+wch (n=1)       0.6863       0.6927       0.7784       1.0049       0.0168       0.0059
+
+[mean]                 label_dice   clean_dice  lesion_dice   lesion_vol   inv_lesion     inv_peri
+none               (n=1)       0.6890       0.6929       0.7414       1.0309       0.0332       0.0234
+acute              (n=1)       0.6796       0.6843       0.7349       0.9891       0.0304       0.0229
+typed              (n=1)       0.6843       0.6882       0.7395       1.0431       0.0288       0.0178
+random             (n=1)       0.6796       0.6841       0.7328       0.9839       0.0326       0.0213
+typed+random       (n=1)       0.6890       0.6936       0.7424       1.0331       0.0365       0.0267
+typed+random+wch   (n=1)       0.6789       0.6832       0.7323       1.0087       0.0222       0.0127
+acute+mednorm      (n=1)       0.6874       0.6922       0.7412       1.0085       0.0313       0.0124
+typed+random+mednorm (n=1)       0.6863       0.6899       0.7406       1.0401       0.0230       0.0081
+typed+random+mednorm+wch (n=1)       0.6835       0.6875       0.7368       1.0202       0.0178       0.0060
+ALL_DONE
+[typed+random+mednorm s1] 250/2000 dice-loss 0.5310 (0.47s/it)
+[acute s1] 250/2000 dice-loss 0.3379 (0.48s/it)
+[typed+random+mednorm s1] 500/2000 dice-loss 0.2207 (0.48s/it)
+[acute s1] 500/2000 dice-loss 0.3935 (0.49s/it)
+[typed+random+mednorm s1] 750/2000 dice-loss 0.4285 (0.49s/it)
+[acute s1] 750/2000 dice-loss 0.3664 (0.49s/it)
+[typed+random+mednorm s1] 1000/2000 dice-loss 0.3876 (0.49s/it)
+[acute s1] 1000/2000 dice-loss 0.3921 (0.49s/it)
+[typed+random+mednorm s1] 1250/2000 dice-loss 0.3394 (0.49s/it)
+[acute s1] 1250/2000 dice-loss 0.3289 (0.49s/it)
+[typed+random+mednorm s1] 1500/2000 dice-loss 0.2626 (0.49s/it)
+[acute s1] 1500/2000 dice-loss 0.2378 (0.49s/it)
+[typed+random+mednorm s1] 1750/2000 dice-loss 0.3644 (0.49s/it)
+[acute s1] 1750/2000 dice-loss 0.3619 (0.49s/it)
+[typed+random+mednorm s1] 2000/2000 dice-loss 0.3835 (0.49s/it)
+saved /home/user/lireg/experiments/results/t2_shinethrough/stage1_typed+random+mednorm_s1.pt
+[acute s1] 2000/2000 dice-loss 0.3089 (0.49s/it)
+saved /home/user/lireg/experiments/results/t2_shinethrough/stage1_acute_s1.pt
+[none s1] 250/2000 dice-loss 0.4730 (0.46s/it)
+[typed+random s1] 250/2000 dice-loss 0.5311 (0.48s/it)
+[none s1] 500/2000 dice-loss 0.4531 (0.48s/it)
+[typed+random s1] 500/2000 dice-loss 0.2206 (0.49s/it)
+[none s1] 750/2000 dice-loss 0.3591 (0.47s/it)
+[typed+random s1] 750/2000 dice-loss 0.4550 (0.48s/it)
+[none s1] 1000/2000 dice-loss 0.2774 (0.47s/it)
+[typed+random s1] 1000/2000 dice-loss 0.3902 (0.48s/it)
+[none s1] 1250/2000 dice-loss 0.3785 (0.47s/it)
+[typed+random s1] 1250/2000 dice-loss 0.3462 (0.48s/it)
+[none s1] 1500/2000 dice-loss 0.2755 (0.47s/it)
+[typed+random s1] 1500/2000 dice-loss 0.2773 (0.48s/it)
+[none s1] 1750/2000 dice-loss 0.2615 (0.47s/it)
+[typed+random s1] 1750/2000 dice-loss 0.3615 (0.48s/it)
+[none s1] 2000/2000 dice-loss 0.3303 (0.47s/it)
+saved /home/user/lireg/experiments/results/t2_shinethrough/stage1_none_s1.pt
+[typed+random s1] 2000/2000 dice-loss 0.3856 (0.47s/it)
+saved /home/user/lireg/experiments/results/t2_shinethrough/stage1_typed+random_s1.pt
+[acute+mednorm s1] 250/2000 dice-loss 0.3379 (0.45s/it)
+[typed+random+mednorm+wch s1] 250/2000 dice-loss 0.2712 (0.47s/it)
+[acute+mednorm s1] 500/2000 dice-loss 0.3936 (0.45s/it)
+[typed+random+mednorm+wch s1] 500/2000 dice-loss 0.4560 (0.46s/it)
+[acute+mednorm s1] 750/2000 dice-loss 0.3686 (0.45s/it)
+[typed+random+mednorm+wch s1] 750/2000 dice-loss 0.3863 (0.46s/it)
+[acute+mednorm s1] 1000/2000 dice-loss 0.3942 (0.46s/it)
+[typed+random+mednorm+wch s1] 1000/2000 dice-loss 0.4920 (0.47s/it)
+[acute+mednorm s1] 1250/2000 dice-loss 0.3321 (0.46s/it)
+[typed+random+mednorm+wch s1] 1250/2000 dice-loss 0.4024 (0.47s/it)
+[acute+mednorm s1] 1500/2000 dice-loss 0.2402 (0.46s/it)
+[typed+random+mednorm+wch s1] 1500/2000 dice-loss 0.4646 (0.47s/it)
+[acute+mednorm s1] 1750/2000 dice-loss 0.3655 (0.47s/it)
+[typed+random+mednorm+wch s1] 1750/2000 dice-loss 0.1389 (0.48s/it)
+[acute+mednorm s1] 2000/2000 dice-loss 0.3053 (0.47s/it)
+saved /home/user/lireg/experiments/results/t2_shinethrough/stage1_acute+mednorm_s1.pt
+[typed+random+mednorm+wch s1] 2000/2000 dice-loss 0.2977 (0.48s/it)
+saved /home/user/lireg/experiments/results/t2_shinethrough/stage1_typed+random+mednorm+wch_s1.pt
+acute+mednorm_s1 {"acute": {"label_dice": 0.7141, "clean_dice": 0.716, "lesion_dice": 0.7182, "lesion_vol": 1.02, "inv_lesion": 0.0137, "inv_peri": 0.0056, "fold_pct": 0.0}, "subacute": {"label_dice": 0.6622, "clean_dice": 0.6655, "lesion_dice": 0.7325, "lesion_vol": 1.0887, "inv_lesion": 0.0302, "inv_peri": 0.0096, "fold_pct": 0.0}, "chronic": {"label_dice": 0.6896, "clean_dice": 0.6959, "lesion_dice": 0.7808, "lesion_vol": 1.016, "inv_lesion": 0.0201, "inv_peri": 0.0061, "fold_pct": 0.0}}
+acute_s1 {"acute": {"label_dice": 0.7123, "clean_dice": 0.7145, "lesion_dice": 0.7212, "lesion_vol": 1.0307, "inv_lesion": 0.028, "inv_peri": 0.0183, "fold_pct": 0.0}, "subacute": {"label_dice": 0.6591, "clean_dice": 0.662, "lesion_dice": 0.7264, "lesion_vol": 1.0739, "inv_lesion": 0.0314, "inv_peri": 0.022, "fold_pct": 0.0}, "chronic": {"label_dice": 0.685, "clean_dice": 0.6926, "lesion_dice": 0.7795, "lesion_vol": 1.032, "inv_lesion": 0.0283, "inv_peri": 0.0208, "fold_pct": 0.0}}
+none_s1 {"acute": {"label_dice": 0.7104, "clean_dice": 0.7143, "lesion_dice": 0.7177, "lesion_vol": 1.019, "inv_lesion": 0.0381, "inv_peri": 0.0252, "fold_pct": 0.0}, "subacute": {"label_dice": 0.6612, "clean_dice": 0.6654, "lesion_dice": 0.7224, "lesion_vol": 1.0644, "inv_lesion": 0.048, "inv_peri": 0.0307, "fold_pct": 0.0}, "chronic": {"label_dice": 0.6914, "clean_dice": 0.6996, "lesion_dice": 0.7845, "lesion_vol": 1.0057, "inv_lesion": 0.0376, "inv_peri": 0.0237, "fold_pct": 0.0}}
+typed+random+mednorm+wch_s1 {"acute": {"label_dice": 0.7095, "clean_dice": 0.7121, "lesion_dice": 0.7112, "lesion_vol": 1.0041, "inv_lesion": 0.0169, "inv_peri": 0.0058, "fold_pct": 0.0}, "subacute": {"label_dice": 0.6532, "clean_dice": 0.6573, "lesion_dice": 0.718, "lesion_vol": 1.0438, "inv_lesion": 0.0276, "inv_peri": 0.01, "fold_pct": 0.0}, "chronic": {"label_dice": 0.6825, "clean_dice": 0.6897, "lesion_dice": 0.7788, "lesion_vol": 0.999, "inv_lesion": 0.0167, "inv_peri": 0.0048, "fold_pct": 0.0}}
+typed+random+mednorm_s1 {"acute": {"label_dice": 0.7161, "clean_dice": 0.7185, "lesion_dice": 0.7172, "lesion_vol": 0.9988, "inv_lesion": 0.0267, "inv_peri": 0.0083, "fold_pct": 0.0}, "subacute": {"label_dice": 0.6603, "clean_dice": 0.6639, "lesion_dice": 0.7255, "lesion_vol": 1.065, "inv_lesion": 0.0311, "inv_peri": 0.0108, "fold_pct": 0.0}, "chronic": {"label_dice": 0.6884, "clean_dice": 0.6959, "lesion_dice": 0.7834, "lesion_vol": 0.9934, "inv_lesion": 0.0349, "inv_peri": 0.0094, "fold_pct": 0.0}}
+typed+random_s1 {"acute": {"label_dice": 0.7045, "clean_dice": 0.7068, "lesion_dice": 0.7157, "lesion_vol": 1.0314, "inv_lesion": 0.0903, "inv_peri": 0.0684, "fold_pct": 0.0}, "subacute": {"label_dice": 0.6479, "clean_dice": 0.6505, "lesion_dice": 0.7097, "lesion_vol": 1.0197, "inv_lesion": 0.0695, "inv_peri": 0.0624, "fold_pct": 0.0}, "chronic": {"label_dice": 0.6754, "clean_dice": 0.6827, "lesion_dice": 0.7767, "lesion_vol": 1.019, "inv_lesion": 0.0552, "inv_peri": 0.0352, "fold_pct": 0.0}}
+ALL_DONE_S1

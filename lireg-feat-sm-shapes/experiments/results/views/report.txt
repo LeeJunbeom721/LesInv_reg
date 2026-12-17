@@ -1,0 +1,18 @@
+
+[acute]       bias    visible   vis/bias    vdis   vdis_clean   corr(vdis,bias)
+none       0.0117   0.0201      1.71  -0.0594    -0.0600        -0.361
+les        0.0094   0.0170      1.81  -0.0802    -0.0816         0.140
+
+[subacute]       bias    visible   vis/bias    vdis   vdis_clean   corr(vdis,bias)
+none       0.0110   0.0147      1.34  -0.0690    -0.0645         0.302
+les        0.0090   0.0158      1.76  -0.0678    -0.0631         0.276
+
+[chronic]       bias    visible   vis/bias    vdis   vdis_clean   corr(vdis,bias)
+none       0.0109   0.0173      1.59  -0.0597    -0.0621         0.043
+les        0.0118   0.0184      1.56  -0.1021    -0.1016         0.627
+
+[all]       bias    visible   vis/bias    vdis   vdis_clean   corr(vdis,bias)
+none       0.0112   0.0174      1.55  -0.0626    -0.0622         0.058
+les        0.0101   0.0171      1.69  -0.0839    -0.0827         0.315
+
+pooled corr(vdis,bias) = 0.212   corr(visible,bias) = 0.971

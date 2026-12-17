@@ -1,0 +1,118 @@
+{
+ "args": {
+  "shape": [
+   48,
+   48,
+   48
+  ],
+  "stage1_iters": 1500,
+  "ft_iters": 300,
+  "ft_lr": 0.0001,
+  "lam_vol": 1.0,
+  "lam_dice": 0.1,
+  "n_cohort": 12,
+  "n_heldout": 8,
+  "out": "experiments/results/stage2_combos",
+  "seed": 0
+ },
+ "results": {
+  "stage1 only": {
+   "cohort": {
+    "label_dice": 0.6935680756966273,
+    "lesion_dice": 0.7393988942106565,
+    "lesion_vol": 0.9779719088702578,
+    "fold_pct": 0.0
+   },
+   "heldout": {
+    "label_dice": 0.6565505415201187,
+    "lesion_dice": 0.7337284311652184,
+    "lesion_vol": 1.035326028644196,
+    "fold_pct": 0.0
+   }
+  },
+  "FT": {
+   "cohort": {
+    "label_dice": 0.680831159154574,
+    "lesion_dice": 0.7374875918030739,
+    "lesion_vol": 0.9634846750388105,
+    "fold_pct": 0.0
+   },
+   "heldout": {
+    "label_dice": 0.6406253799796104,
+    "lesion_dice": 0.725146796554327,
+    "lesion_vol": 1.0138303626980745,
+    "fold_pct": 0.0
+   }
+  },
+  "FT+V": {
+   "cohort": {
+    "label_dice": 0.6625234633684158,
+    "lesion_dice": 0.7275410319368044,
+    "lesion_vol": 0.9282060251936194,
+    "fold_pct": 0.0
+   },
+   "heldout": {
+    "label_dice": 0.6222717016935349,
+    "lesion_dice": 0.7334151044487953,
+    "lesion_vol": 1.00360648160283,
+    "fold_pct": 0.0
+   }
+  },
+  "FT+D": {
+   "cohort": {
+    "label_dice": 0.6921520779530207,
+    "lesion_dice": 0.7438510184486707,
+    "lesion_vol": 0.9600960873152928,
+    "fold_pct": 0.0
+   },
+   "heldout": {
+    "label_dice": 0.6551967635750771,
+    "lesion_dice": 0.7378081902861595,
+    "lesion_vol": 1.024807208768868,
+    "fold_pct": 0.0
+   }
+  },
+  "FT+V+D": {
+   "cohort": {
+    "label_dice": 0.6728608657916387,
+    "lesion_dice": 0.728079949816068,
+    "lesion_vol": 0.9345440414280627,
+    "fold_pct": 0.0
+   },
+   "heldout": {
+    "label_dice": 0.6353124603629112,
+    "lesion_dice": 0.7339864522218704,
+    "lesion_vol": 1.0047567891314313,
+    "fold_pct": 0.0
+   }
+  },
+  "FT+V+Wd": {
+   "cohort": {
+    "label_dice": 0.6622446825106939,
+    "lesion_dice": 0.7252306267619133,
+    "lesion_vol": 0.929147661939731,
+    "fold_pct": 0.0
+   },
+   "heldout": {
+    "label_dice": 0.6226335093379021,
+    "lesion_dice": 0.7342143580317497,
+    "lesion_vol": 1.0049788139982165,
+    "fold_pct": 0.0
+   }
+  },
+  "FT+V+D+Wd": {
+   "cohort": {
+    "label_dice": 0.6702032834291458,
+    "lesion_dice": 0.7261626198887825,
+    "lesion_vol": 0.9309508754254118,
+    "fold_pct": 0.0
+   },
+   "heldout": {
+    "label_dice": 0.6292453110218048,
+    "lesion_dice": 0.7339864522218704,
+    "lesion_vol": 1.0047567891314313,
+    "fold_pct": 0.0
+   }
+  }
+ }
+}
